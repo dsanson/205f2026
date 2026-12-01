@@ -23,6 +23,12 @@ website:
         text: Syllabus
       - href: schedule.md
         text: Schedule
+  announcement:
+    position: below-navbar
+    type: info
+    content: |
+      Wed Dec 1st is our last in-class writing day. As discussed in class, if you wish, you can instead
+      use the Final Exam period on Tues Dec 8th, from 12:10--2:10pm, for your last in-class writing day. 
 
 bibliography: [references.json]
 citeproc: true
