@@ -126,7 +126,7 @@ Readings are typically assigned by the week. At a minimum, you should complete t
 
 - - []{rowspan=2} 15
   - M 11/30
-  - TBD
+  - Review/Discussion
 
 - - W 12/2
   - **Writing Day**
